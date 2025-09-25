@@ -1,0 +1,5 @@
+gradio==5.47.0
+Pillow==9.2.0
+Pillow==11.3.0
+torch==2.3.1+cu118
+transformers==4.46.3
